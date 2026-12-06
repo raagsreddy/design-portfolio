@@ -1,0 +1,173 @@
+/* ==========================================================================
+   DESIGN TOKENS — CLEAN PAPER-CRAFT & BOLD DISPLAY (NEUTRAL STUDIO PHASE)
+   Swap these tokens in Phase 2 to apply your final color palette globally.
+   ========================================================================== */
+
+@font-face {
+  font-family: "Musont";
+  src: url("/public/fonts/Musont.otf") format("opentype"),
+       url("../../public/fonts/Musont.otf") format("opentype"),
+       url("./public/fonts/Musont.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("/public/fonts/Montserrat-Regular.otf") format("opentype"),
+       url("./public/fonts/Montserrat-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("/public/fonts/Montserrat-Medium.otf") format("opentype"),
+       url("./public/fonts/Montserrat-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("/public/fonts/Montserrat-SemiBold.otf") format("opentype"),
+       url("./public/fonts/Montserrat-SemiBold.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("/public/fonts/Montserrat-Bold.otf") format("opentype"),
+       url("./public/fonts/Montserrat-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Josefin Sans";
+  src: url("/public/fonts/JosefinSans-Regular.ttf") format("truetype"),
+       url("./public/fonts/JosefinSans-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Josefin Sans";
+  src: url("/public/fonts/JosefinSans-SemiBold.ttf") format("truetype"),
+       url("./public/fonts/JosefinSans-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Josefin Sans";
+  src: url("/public/fonts/JosefinSans-Bold.ttf") format("truetype"),
+       url("./public/fonts/JosefinSans-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Core Editorial Brand Palette */
+  --brand-yellow: #B1A56B; /* Dried Sage */
+  --brand-auburn: #8C0610; /* Spiced Berry */
+  --brand-slate: #B1A56B;  /* Dried Sage accent */
+  --brand-bistre: #66140E; /* Sunset Flame */
+  --brand-vanilla: #F4D4A6; /* Soft Birch (replaces white) */
+
+  /* Full-Screen Landing Studio Matte Canvas (Dusty Rose #B36C60 + Soft Birch #F4D4A6 ink) */
+  --hero-backdrop: #B36C60;
+  --hero-backdrop-deep: #B36C60;
+  --hero-backdrop-light: #B36C60;
+  --hero-ink: #F4D4A6;
+  --hero-ink-soft: #F4D4A6;
+
+  /* Sculpted Origami Paper & Painted Brush Swatches */
+  --origami-bright: #F4D4A6;
+  --origami-mid: #B1A56B;
+  --origami-shade: #8C0610;
+  --origami-crease: #66140E;
+
+  --swatch-1: #8C0610;
+  --swatch-2: #B1A56B;
+  --swatch-3: #B36C60;
+  --swatch-4: #F4D4A6;
+  --swatch-soft-1: #F4D4A6;
+  --swatch-soft-2: #B1A56B;
+
+  /* Interior Page Canvas (#B36C60 Dusty Rose backdrop, #F4D4A6 Soft Birch cards & surfaces) */
+  --paper-bg: #B36C60;
+  --paper-surface: #F4D4A6;
+  --paper-manila-1: #F4D4A6;
+  --paper-manila-2: #B1A56B;
+  --paper-manila-3: #8C0610;
+  --paper-manila-4: #66140E;
+  --paper-card: #F4D4A6;
+  --paper-tape: rgba(177, 165, 107, 0.62);
+
+  /* Canvas Ink (light Soft Birch & deep Sunset Flame accents on #B36C60 Dusty Rose backdrop) */
+  --canvas-ink: #F4D4A6;
+  --canvas-ink-soft: rgba(244, 212, 166, 0.9);
+  --canvas-ink-muted: #66140E;
+
+  /* Card & Paper Ink (Sunset Flame #66140E for sharp contrast on Soft Birch & Dried Sage) */
+  --ink: #66140E;
+  --ink-soft: #8C0610;
+  --ink-muted: rgba(102, 20, 14, 0.74);
+  --ink-faint: rgba(102, 20, 14, 0.2);
+  --ink-rule: rgba(102, 20, 14, 0.14);
+
+  /* Accent Tokens */
+  --accent-primary: #8C0610;
+  --accent-highlight: #F4D4A6;
+  --accent-highlight-strong: #B1A56B;
+  --accent-chat-out: #66140E;
+  --accent-chat-out-text: #F4D4A6;
+  --accent-chat-in: #F4D4A6;
+
+  /* Discipline Folder Swatches */
+  --disc-all: #B1A56B;
+  --disc-product: #66140E;
+  --disc-uiux: #F4D4A6;
+  --disc-graphics: #8C0610;
+  --disc-archive: #B1A56B;
+
+  /* Typography — Clean Bold Geometric Display + Friendly Sans + Procreate Marker */
+  --font-display: "Outfit", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-primary: var(--font-display);
+  --font-signature: "Josefin Sans", var(--font-display);
+  --font-base: "Josefin Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-secondary: "Josefin Sans", var(--font-display);
+  --font-serif: "Outfit", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-hand: "Caveat", cursive;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Soft Sculpted Studio Shadows (Sunset Flame #66140E tinted shadows) */
+  --shadow-paper-sm: 0 4px 14px rgba(102, 20, 14, 0.1);
+  --shadow-paper-md: 0 14px 36px rgba(102, 20, 14, 0.16), 0 2px 6px rgba(102, 20, 14, 0.08);
+  --shadow-paper-lg: 0 28px 64px rgba(102, 20, 14, 0.24), 0 6px 16px rgba(102, 20, 14, 0.12);
+
+  /* Radii & Layout */
+  --radius-paper: 6px;
+  --radius-folder: 16px;
+  --radius-card: 14px;
+  --max-width: 1160px;
+  --side-rail-width: 58px;
+
+  /* Motion Timing Palette */
+  --dur-quick: 220ms;
+  --dur-std: 460ms;
+  --dur-slow: 720ms;
+  --ease-paper: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-playful: cubic-bezier(0.34, 1.45, 0.64, 1);
+}

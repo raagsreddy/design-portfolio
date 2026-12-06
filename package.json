@@ -1,0 +1,21 @@
+{
+  "name": "raaga-product-design-portfolio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Multidisciplinary Product Design Portfolio — Handmade Paper-Craft & Stop-Motion Interactive Prototype",
+  "scripts": {
+    "dev": "python3 -m http.server 4173",
+    "vite:dev": "vite",
+    "vite:build": "vite build"
+  },
+  "dependencies": {
+    "gsap": "^3.12.5",
+    "htm": "^3.1.1",
+    "lenis": "^1.1.18",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "rough-notation": "^0.5.1",
+    "roughjs": "^4.6.6"
+  }
+}
