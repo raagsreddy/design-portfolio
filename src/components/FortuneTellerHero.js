@@ -242,7 +242,7 @@ export function FortuneTellerHero({ onNavigate }) {
 
           <!-- Whisper-Quiet Top Signature Bar -->
           <header className="ft-topbar ft-chrome-scrub ft-entrance-item">
-            <span className="ft-signature">RAAGA VIJAY KUMAR REDDY</span>
+            <span className="ft-signature">RAAGA REDDY</span>
             <span className="ft-signature-role">Industrial Design Portfolio</span>
           </header>
 
