@@ -129,9 +129,6 @@ export function EducationCards() {
                   ${card.doodleNote
                     ? html`<span className="hand-note">✎ ${card.doodleNote}</span>`
                     : html`<span></span>`}
-                  ${isTop
-                    ? html`<span className="index-card__cue">Tap card to flip →</span>`
-                    : null}
                 </div>
               </article>
             `;

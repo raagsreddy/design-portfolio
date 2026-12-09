@@ -90,6 +90,9 @@ export function ExperienceChat() {
     setAskedIds([]);
     setIsTyping(false);
     setMessages([messages[0]]);
+    requestAnimationFrame(() => {
+      document.getElementById("experience")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
   };
 
   return html`
@@ -197,6 +200,12 @@ export function ExperienceChat() {
                 </div>
               `
             : null}
+
+          <div className="chat-sheet__footer">
+            <button type="button" className="btn-paper btn-paper--sm" onClick=${handleReset}>
+              ↺ Replay Chat
+            </button>
+          </div>
         </div>
 
         <!-- Tools & Software Card -->

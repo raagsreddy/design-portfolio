@@ -35,7 +35,6 @@ export function HobbiesBookshelf() {
       <div className="section-header section-header--level">
         <div className="section-header-row">
           <h2 className="section-title">Hobbies</h2>
-          <p className="section-lead">Select a title</p>
         </div>
       </div>
 

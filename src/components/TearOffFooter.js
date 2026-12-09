@@ -58,16 +58,31 @@ export function TearOffFooter({ onBackToTop }) {
                 <div className="tear-stub" aria-hidden="true">
                   <span>TAKEN ✓</span>
                 </div>
-                <button
-                  type="button"
-                  className=${`tear-strip ${strip.isDark ? "is-dark" : ""}`}
-                  style=${{ "--strip-bg": strip.tone }}
-                  onClick=${() => handleTear(strip)}
-                  aria-label=${`${strip.label} — ${strip.sub}`}
-                >
-                  <span className="tear-strip__label">${strip.label}</span>
-                  <span className="tear-strip__sub">${strip.sub}</span>
-                </button>
+                ${strip.actionType === "link" && strip.href
+                  ? html`
+                      <a
+                        href=${strip.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className=${`tear-strip ${strip.isDark ? "is-dark" : ""}`}
+                        style=${{ "--strip-bg": strip.tone, textDecoration: "none" }}
+                        onClick=${() => handleTear(strip)}
+                        aria-label=${strip.label}
+                      >
+                        <span className="tear-strip__label">${strip.label}</span>
+                      </a>
+                    `
+                  : html`
+                      <button
+                        type="button"
+                        className=${`tear-strip ${strip.isDark ? "is-dark" : ""}`}
+                        style=${{ "--strip-bg": strip.tone }}
+                        onClick=${() => handleTear(strip)}
+                        aria-label=${strip.label}
+                      >
+                        <span className="tear-strip__label">${strip.label}</span>
+                      </button>
+                    `}
               </div>
             `;
           })}

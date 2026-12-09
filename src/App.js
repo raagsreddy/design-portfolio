@@ -8,10 +8,10 @@ import { SideTabs } from "./components/SideTabs.js?v=54";
 import { FortuneTellerHero } from "./components/FortuneTellerHero.js?v=65";
 import { PortfolioFolders } from "./components/PortfolioFolders.js?v=65";
 import { CaseStudyOverlay } from "./components/CaseStudyOverlay.js?v=54";
-import { ExperienceChat } from "./components/ExperienceChat.js?v=66";
-import { EducationCards } from "./components/EducationCards.js?v=66";
-import { HobbiesBookshelf } from "./components/HobbiesBookshelf.js?v=66";
-import { TearOffFooter } from "./components/TearOffFooter.js?v=73";
+import { ExperienceChat } from "./components/ExperienceChat.js?v=80";
+import { EducationCards } from "./components/EducationCards.js?v=75";
+import { HobbiesBookshelf } from "./components/HobbiesBookshelf.js?v=85";
+import { TearOffFooter } from "./components/TearOffFooter.js?v=88";
 
 const html = htm.bind(React.createElement);
 
