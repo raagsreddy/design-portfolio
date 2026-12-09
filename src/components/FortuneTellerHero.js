@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import htm from "htm";
-import { PILLARS } from "../data/portfolioData.js?v=54";
+import { PILLARS } from "../data/portfolioData.js?v=65";
 
 const html = htm.bind(React.createElement);
 
@@ -9,7 +9,7 @@ const FLAP_DEFS = {
     id: "portfolio",
     num: "01",
     label: "Portfolio",
-    color: "#F4D4A6",
+    color: "#DF9F3E",
     img: "./public/art/fortune-teller/flap-tl.png?v=40",
     poly: "250,230 100,290 90,320 110,380 140,440 180,500 220,560 260,606 380,560 482,504 460,430 450,370 435,310 400,250 350,224",
     scrubClass: "origami-petal-scrub--tl",
@@ -21,7 +21,7 @@ const FLAP_DEFS = {
     id: "experience",
     num: "02",
     label: "Experience",
-    color: "#8C0610",
+    color: "#A83536",
     img: "./public/art/fortune-teller/flap-tr.png?v=40",
     poly: "630,50 510,130 440,210 428,240 440,300 470,380 495,460 520,520 700,440 768,360 760,280 735,190 710,110 680,42",
     scrubClass: "origami-petal-scrub--tr",
@@ -33,7 +33,7 @@ const FLAP_DEFS = {
     id: "education",
     num: "03",
     label: "Education",
-    color: "#66140E",
+    color: "#3D636D",
     img: "./public/art/fortune-teller/flap-bl.png?v=40",
     poly: "468,536 340,580 274,612 285,690 305,770 320,850 350,940 366,962 430,920 530,840 614,732 590,670 540,590",
     scrubClass: "origami-petal-scrub--bl",
@@ -45,7 +45,7 @@ const FLAP_DEFS = {
     id: "hobbies",
     num: "04",
     label: "Hobbies",
-    color: "#F4D4A6",
+    color: "#447044",
     img: "./public/art/fortune-teller/flap-br.png?v=40",
     poly: "772,418 640,470 520,530 512,545 540,610 575,670 620,725 740,772 880,760 942,710 910,630 875,565 840,505 800,450",
     scrubClass: "origami-petal-scrub--br",

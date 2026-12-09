@@ -247,6 +247,11 @@ button {
     color var(--dur-quick) ease;
 }
 
+.side-tab--hub {
+  background: #B36C60;
+  color: var(--brand-vanilla);
+}
+
 .side-tab--portfolio {
   background: var(--brand-yellow);
   color: var(--ink);
@@ -361,7 +366,7 @@ button {
 .ft-signature-role {
   font-family: var(--font-primary);
   font-weight: 600;
-  color: var(--hero-ink);
+  color: #8C0610;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   font-size: clamp(1.01rem, calc(1.12vw + 3px), 1.17rem);
@@ -1662,7 +1667,7 @@ button {
   border-radius: 12px;
   padding: 24px 20px 20px;
   box-shadow: var(--shadow-paper-sm);
-  transform: rotate(0.9deg);
+  transform: none;
 }
 
 .exp-tools-card__title {
@@ -2163,7 +2168,7 @@ button {
 
 .tear-strips-row {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   border-radius: 0 0 3px 3px;
   border-bottom: 1.5px solid var(--ink);
   overflow: hidden;
@@ -2235,7 +2240,7 @@ button {
 .tear-strip__label {
   writing-mode: vertical-rl;
   transform: rotate(180deg);
-  font-family: var(--font-mono);
+  font-family: var(--font-primary);
   font-weight: 500;
   font-size: 0.973rem;
   letter-spacing: 0.08em;
@@ -2391,7 +2396,12 @@ button {
   .side-tab__label {
     writing-mode: horizontal-tb;
     transform: none;
-    font-size: 0.932rem;
+    font-size: 0.86rem;
+    white-space: nowrap;
+  }
+
+  .section-header-row .section-lead {
+    text-align: left;
   }
 
   .side-tab__num {
@@ -2417,6 +2427,48 @@ button {
 }
 
 @media (max-width: 640px) {
+  .ft-topbar {
+    justify-content: center;
+    text-align: center;
+    gap: 6px 14px;
+  }
+
+  .side-tabs-rail {
+    gap: 4px;
+    padding: 5px;
+  }
+
+  .side-tab {
+    padding: 7px 6px;
+  }
+
+  .side-tab__label {
+    font-size: 0.78rem;
+  }
+
+  .room-section {
+    padding: 60px 0;
+  }
+
+  .chat-bubble {
+    max-width: 92%;
+    padding: 12px 14px;
+  }
+
+  .chat-exp-top {
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .chat-exp-dates {
+    text-align: left;
+  }
+
+  .chat-sheet__header {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
   .projects-grid,
   .offering-grid {
     grid-template-columns: 1fr;
@@ -2446,7 +2498,7 @@ button {
   }
 
   .tear-strips-row {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: 1fr;
   }
 
   .tear-slot {
@@ -2464,7 +2516,11 @@ button {
   }
 
   .flashcard-deck {
-    min-height: 410px;
+    min-height: 455px;
+  }
+
+  .index-card {
+    padding: 20px 18px;
   }
 }
 

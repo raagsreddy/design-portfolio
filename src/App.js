@@ -5,13 +5,13 @@ import Lenis from "lenis";
 import { PROJECTS } from "./data/portfolioData.js?v=54";
 import { LineBoilFilter } from "./components/LineBoilFilter.js?v=55";
 import { SideTabs } from "./components/SideTabs.js?v=54";
-import { FortuneTellerHero } from "./components/FortuneTellerHero.js?v=63";
-import { PortfolioFolders } from "./components/PortfolioFolders.js?v=54";
+import { FortuneTellerHero } from "./components/FortuneTellerHero.js?v=65";
+import { PortfolioFolders } from "./components/PortfolioFolders.js?v=65";
 import { CaseStudyOverlay } from "./components/CaseStudyOverlay.js?v=54";
-import { ExperienceChat } from "./components/ExperienceChat.js?v=54";
-import { EducationCards } from "./components/EducationCards.js?v=54";
-import { HobbiesBookshelf } from "./components/HobbiesBookshelf.js?v=54";
-import { TearOffFooter } from "./components/TearOffFooter.js?v=54";
+import { ExperienceChat } from "./components/ExperienceChat.js?v=66";
+import { EducationCards } from "./components/EducationCards.js?v=66";
+import { HobbiesBookshelf } from "./components/HobbiesBookshelf.js?v=66";
+import { TearOffFooter } from "./components/TearOffFooter.js?v=73";
 
 const html = htm.bind(React.createElement);
 

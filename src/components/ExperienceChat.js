@@ -96,7 +96,6 @@ export function ExperienceChat() {
     <section id="experience" className="room-section room-experience">
       <div className="section-header">
         <div className="section-header__meta">
-          <span className="mono-label">02 / EXPERIENCE — INTERACTIVE TEXT CHAIN</span>
           <h2 className="section-title">Experience</h2>
         </div>
         <div className="section-header__tools">
@@ -202,7 +201,6 @@ export function ExperienceChat() {
 
         <!-- Tools & Software Card -->
         <aside className="exp-quick-card">
-          <span className="paper-tape paper-tape--top" aria-hidden="true"></span>
           <h3 className="exp-tools-card__title">TOOLS  AND  SOFTWARE</h3>
           <ul className="exp-tools-list">
             <li className="exp-tool-item">Figma</li>

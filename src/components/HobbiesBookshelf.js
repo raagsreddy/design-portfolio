@@ -33,7 +33,6 @@ export function HobbiesBookshelf() {
   return html`
     <section id="hobbies" className="room-section room-hobbies">
       <div className="section-header section-header--level">
-        <span className="mono-label">04 / HOBBIES & ABOUT ME — THE PERSONAL CURATION</span>
         <div className="section-header-row">
           <h2 className="section-title">Hobbies</h2>
           <p className="section-lead">Select a title</p>

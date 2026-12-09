@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import htm from "htm";
-import { DISCIPLINES, PROJECTS } from "../data/portfolioData.js?v=54";
+import { DISCIPLINES, PROJECTS } from "../data/portfolioData.js?v=65";
 import { ProjectSketch } from "./SketchIllustrations.js?v=54";
 
 const html = htm.bind(React.createElement);

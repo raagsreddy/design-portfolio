@@ -57,7 +57,6 @@ export function EducationCards() {
   return html`
     <section id="education" className="room-section room-education">
       <div className="section-header section-header--edu">
-        <span className="mono-label">03 / EDUCATION — INDEX-CARD STACK</span>
         <div className="section-header-row">
           <h2 className="section-title">Education</h2>
           <p className="section-lead">Tap on the cards!</p>

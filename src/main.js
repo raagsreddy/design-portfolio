@@ -1,7 +1,7 @@
 import React from "react";
 import { createRoot } from "react-dom/client";
 import htm from "htm";
-import { App } from "./App.js?v=63";
+import { App } from "./App.js?v=73";
 
 // Register GSAP plugins synchronously BEFORE React mounts any child ScrollTrigger effects
 if (window.gsap) {

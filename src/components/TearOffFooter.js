@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import htm from "htm";
-import { TEAR_OFF_STRIPS } from "../data/portfolioData.js?v=54";
+import { TEAR_OFF_STRIPS } from "../data/portfolioData.js?v=73";
 
 const html = htm.bind(React.createElement);
 
@@ -34,11 +34,7 @@ export function TearOffFooter({ onBackToTop }) {
   return html`
     <footer id="contact" className="room-section room-footer">
       <div className="tear-flyer">
-        <span className="paper-tape paper-tape--tl" aria-hidden="true"></span>
-        <span className="paper-tape paper-tape--tr" aria-hidden="true"></span>
-
         <div className="tear-flyer__poster">
-          <span className="mono-label">05 / CONTACT & LINKS — TEAR-OFF FLYER</span>
           <h2 className="tear-flyer__headline">
             Take what<br />you need
           </h2>
